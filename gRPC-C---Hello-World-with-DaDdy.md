@@ -1,4 +1,4 @@
-# gRPC C++ Hello World Tutorial (DaDdy way)
+# gRPC C++ Hello World Tutorial (DaD's way)
 
 ### Overview
 
@@ -126,4 +126,4 @@ $ greeter_client.exe
 $ Greeter received: Hello world
 ```
 
-Good lack!
+Good luck!
