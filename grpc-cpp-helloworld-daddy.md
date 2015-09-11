@@ -28,7 +28,7 @@ Installation may take some time.
 
 You must have a good Internet connection without traffic limitations.
 
-### Command Promt way
+## A. Command Promt way
 
 From "Start" menu open "Visual Studio 2013" -> "Visual Studio Tools":
 
@@ -126,4 +126,12 @@ $ greeter_client.exe
 $ Greeter received: Hello world
 ```
 
-Good luck!
+## B. CMake (cmake-gui) and Visual Studio IDE way
+
+Someone would describe... I try to find the strength later.
+
+## C. Qt Creator and CMake project way
+
+Someone would describe... I try to find the strength later.
+
+### Good luck!
